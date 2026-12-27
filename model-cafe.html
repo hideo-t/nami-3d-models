@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <script>{
+globalThis.NAMI_QUERY="?model=cafe";
+const near=u=>typeof u==='string'&&u[0]==='/'?'.'+u:u,F=globalThis.fetch,R=globalThis.Request,go=m=>parent.postMessage({model:m},'*');
+globalThis.fetch=(u,o)=>F(near(u),o);globalThis.Request=class extends R{constructor(u,o){super(near(u),o);}};
+const stop=()=>{parent.postMessage({blocked:true},'*');throw Error('この閲覧用ページでは、画像やPDFを保存できません。');};
+const click=HTMLAnchorElement.prototype.click;HTMLAnchorElement.prototype.click=function(){this.hasAttribute('download')?stop():click.call(this);};
+globalThis.print=stop;globalThis.confirm=()=>true;
+addEventListener('click',e=>{const a=e.target.closest?.('a[href]');if(!a)return;const h=a.getAttribute('href');
+  if(a.hasAttribute('download')){e.preventDefault();parent.postMessage({blocked:true},'*');}
+  else if(h.startsWith('?model=')||a.matches('.cafe-link')){e.preventDefault();e.stopImmediatePropagation();go(h.startsWith('?model=')?h.slice(7):'');}},true);
+addEventListener('change',e=>{if(e.target.id==='og-model'){e.stopImmediatePropagation();go(e.target.value);}},true);
+}</script><style>a[href^="/?demo"],a[href="/index.html"]{display:none!important}</style>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1d4845">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <title>NAMI 120 ｜ 海辺の3Dモデルハウス・公開テスト</title>
+  <meta name="description" content="海辺のトレーラーハウスを3Dで内覧。設備を変えると、工事費を含む概算がその場で変わります。すべて架空のデモです。">
+  <link rel="icon" type="image/svg+xml" href="./nami.svg">
+  <script type="module" crossorigin src="./assets/bim-viD3-Xlx.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/bim-BUUeikDx.css">
+</head>
+<body>
+  <main id="studio">
+    <header class="bar" id="top"></header>
+    <div id="work">
+      <aside id="library" aria-label="設備ライブラリ"></aside>
+      <section id="scene" aria-label="3D展示場">
+        <canvas id="view" tabindex="0" aria-label="3Dモデルハウス"></canvas>
+        <div id="sheet" hidden><canvas id="drawing" width="1500" height="610" aria-label="設備平面図"></canvas></div>
+        <div id="scene-ui"></div>
+        <div id="loading" role="status"><div class="load-logo">NAMI</div><span>モデルハウスを読み込んでいます</span></div>
+        <div id="notice" role="status" aria-live="polite" hidden></div>
+      </section>
+      <aside id="selection" aria-label="仕様と配置"></aside>
+      <button type="button" id="scrim" aria-label="サイドパネルを閉じる" hidden></button>
+    </div>
+    <footer id="total"></footer>
+  </main>
+  <dialog id="dialog" aria-labelledby="modal-title"></dialog>
+  
+  <noscript>3D表示にはJavaScriptを有効にしてください。</noscript>
+</body>
+</html>

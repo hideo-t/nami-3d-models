@@ -1,0 +1,508 @@
+{
+  "floorY": 0.62,
+  "bounds": {
+    "minX": -6,
+    "maxX": 6,
+    "minZ": -1.7,
+    "maxZ": 1.7
+  },
+  "initialRoom": "living",
+  "landing": {
+    "bounds": {
+      "minX": 5.78,
+      "maxX": 6.81,
+      "minZ": -0.11,
+      "maxZ": 0.95
+    },
+    "axis": "x",
+    "threshold": 6,
+    "steps": [
+      {
+        "until": 6.404,
+        "y": 0.4405
+      },
+      {
+        "until": 6.81,
+        "y": 0.2325
+      }
+    ]
+  },
+  "deck": {
+    "frontZ": 1.76,
+    "originY": 0,
+    "sourceWidth": 12,
+    "sourceDepth": 3,
+    "standard": {
+      "width": 6,
+      "depth": 2.1,
+      "centerX": 0.95
+    },
+    "large": {
+      "width": 9,
+      "depth": 3,
+      "centerX": 0.8
+    },
+    "furniture": [
+      {
+        "id": "deck-chair-west",
+        "minX": -4.2,
+        "maxX": -3.37,
+        "minZ": 1.02,
+        "maxZ": 1.82
+      },
+      {
+        "id": "deck-chair-east",
+        "minX": -2.03,
+        "maxX": -1.2,
+        "minZ": 1.02,
+        "maxZ": 1.82
+      },
+      {
+        "id": "deck-table",
+        "minX": -3.09,
+        "maxX": -2.31,
+        "minZ": 1.08,
+        "maxZ": 1.76
+      }
+    ]
+  },
+  "lights": [
+    {
+      "x": -4.35,
+      "y": 2.78,
+      "z": 0.05,
+      "power": 40
+    },
+    {
+      "x": -1.6,
+      "y": 2.78,
+      "z": -0.5,
+      "power": 30
+    },
+    {
+      "x": 0.15,
+      "y": 2.78,
+      "z": -0.35,
+      "power": 46
+    },
+    {
+      "x": 3.28,
+      "y": 2.78,
+      "z": 0.51,
+      "power": 52
+    },
+    {
+      "x": 5.18,
+      "y": 2.78,
+      "z": 0.31,
+      "power": 22
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "north",
+      "minX": -6,
+      "maxX": 6,
+      "minZ": -1.7,
+      "maxZ": -1.58,
+      "group": "fixed"
+    },
+    {
+      "id": "west",
+      "minX": -6,
+      "maxX": -5.87,
+      "minZ": -1.7,
+      "maxZ": 1.7,
+      "group": "fixed"
+    },
+    {
+      "id": "ocean-west",
+      "minX": -5.87,
+      "maxX": 0.75,
+      "minZ": 1.58,
+      "maxZ": 1.7,
+      "group": "fixed"
+    },
+    {
+      "id": "ocean-east",
+      "minX": 3.75,
+      "maxX": 6,
+      "minZ": 1.58,
+      "maxZ": 1.7,
+      "group": "fixed"
+    },
+    {
+      "id": "utility-outer-north",
+      "minX": 5.88,
+      "maxX": 6,
+      "minZ": -1.7,
+      "maxZ": -0.08,
+      "group": "fixed"
+    },
+    {
+      "id": "utility-outer-south",
+      "minX": 5.88,
+      "maxX": 6,
+      "minZ": 0.92,
+      "maxZ": 1.7,
+      "group": "fixed"
+    },
+    {
+      "id": "bedroom-inner-north",
+      "minX": -2.98,
+      "maxX": -2.86,
+      "minZ": -1.58,
+      "maxZ": 0.37,
+      "group": "fixed"
+    },
+    {
+      "id": "bedroom-inner-south",
+      "minX": -2.98,
+      "maxX": -2.86,
+      "minZ": 1.35,
+      "maxZ": 1.61,
+      "group": "fixed"
+    },
+    {
+      "id": "bath-east",
+      "minX": -0.61,
+      "maxX": -0.49,
+      "minZ": -1.58,
+      "maxZ": 0.48,
+      "group": "fixed"
+    },
+    {
+      "id": "bath-front-left",
+      "minX": -2.86,
+      "maxX": -2.54,
+      "minZ": 0.37,
+      "maxZ": 0.49,
+      "group": "fixed"
+    },
+    {
+      "id": "bath-front-right",
+      "minX": -1.55,
+      "maxX": -0.49,
+      "minZ": 0.37,
+      "maxZ": 0.49,
+      "group": "fixed"
+    },
+    {
+      "id": "patio-fixed-pane",
+      "minX": 0.75,
+      "maxX": 2.25,
+      "minZ": 1.59,
+      "maxZ": 1.7,
+      "group": "fixed"
+    },
+    {
+      "id": "shower",
+      "minX": -2.79,
+      "maxX": -1.82,
+      "minZ": -1.54,
+      "maxZ": -0.62,
+      "group": "fixed"
+    },
+    {
+      "id": "washvanity",
+      "minX": -1.38,
+      "maxX": -0.64,
+      "minZ": 0.025,
+      "maxZ": 0.37,
+      "group": "fixed"
+    },
+    {
+      "id": "toilet",
+      "minX": -1.46,
+      "maxX": -0.66,
+      "minZ": -1.55,
+      "maxZ": -0.86,
+      "group": "fixed"
+    },
+    {
+      "id": "galley",
+      "minX": -0.4,
+      "maxX": 3.61,
+      "minZ": -1.56,
+      "maxZ": -0.91,
+      "group": "fixed"
+    },
+    {
+      "id": "utility-cabinet",
+      "minX": 4.78,
+      "maxX": 5.86,
+      "minZ": -1.55,
+      "maxZ": -0.89,
+      "group": "fixed"
+    },
+    {
+      "id": "utility-side-cabinet",
+      "minX": 5.26,
+      "maxX": 5.86,
+      "minZ": 1.08,
+      "maxZ": 1.57,
+      "group": "fixed"
+    },
+    {
+      "id": "platform-bed",
+      "minX": -5.69,
+      "maxX": -3.52,
+      "minZ": -1.5,
+      "maxZ": 0.055,
+      "group": "furniture"
+    },
+    {
+      "id": "bedside-table",
+      "minX": -5.67,
+      "maxX": -5.22,
+      "minZ": 0.17,
+      "maxZ": 0.58,
+      "group": "furniture"
+    },
+    {
+      "id": "bedroom-wardrobe",
+      "minX": -3.48,
+      "maxX": -3,
+      "minZ": -1.52,
+      "maxZ": 0.28,
+      "group": "furniture"
+    },
+    {
+      "id": "settee",
+      "minX": -0.01,
+      "maxX": 1.43,
+      "minZ": 0.89,
+      "maxZ": 1.54,
+      "group": "furniture"
+    },
+    {
+      "id": "settee-table",
+      "minX": 1.5,
+      "maxX": 1.91,
+      "minZ": 0.9,
+      "maxZ": 1.32,
+      "group": "furniture"
+    },
+    {
+      "id": "dining-table",
+      "minX": 3.85,
+      "maxX": 4.55,
+      "minZ": -0.76,
+      "maxZ": 0.1,
+      "group": "furniture"
+    },
+    {
+      "id": "dining-chair",
+      "minX": 4.68,
+      "maxX": 5.12,
+      "minZ": -0.71,
+      "maxZ": -0.23,
+      "group": "furniture"
+    }
+  ],
+  "doors": [
+    {
+      "id": "patio",
+      "node": "Door_Patio",
+      "cx": 3,
+      "cz": 1.67,
+      "w": 1.46,
+      "d": 0.065,
+      "axis": "x",
+      "amount": -1.46,
+      "kind": "slide",
+      "occupiedWhenOpen": {
+        "minX": 0.8,
+        "maxX": 2.27,
+        "minZ": 1.62,
+        "maxZ": 1.73
+      }
+    },
+    {
+      "id": "entry",
+      "node": "Door_Entry",
+      "cx": 5.98,
+      "cz": 0.42,
+      "w": 0.067,
+      "d": 1,
+      "amount": -1.5707963267948966,
+      "kind": "hinge",
+      "pivot": [
+        5.98,
+        -0.08
+      ],
+      "occupiedWhenOpen": {
+        "minX": 4.98,
+        "maxX": 6,
+        "minZ": -0.12,
+        "maxZ": -0.044
+      }
+    },
+    {
+      "id": "bedroom",
+      "node": "Door_Bedroom",
+      "cx": -2.92,
+      "cz": 0.86,
+      "w": 0.062,
+      "d": 0.98,
+      "amount": -1.5707963267948966,
+      "kind": "hinge",
+      "pivot": [
+        -2.92,
+        0.37
+      ],
+      "occupiedWhenOpen": {
+        "minX": -3.9,
+        "maxX": -2.89,
+        "minZ": 0.33,
+        "maxZ": 0.41
+      }
+    },
+    {
+      "id": "bath",
+      "node": "Door_Bath",
+      "cx": -2.045,
+      "cz": 0.43,
+      "w": 0.99,
+      "d": 0.061,
+      "amount": 1.5707963267948966,
+      "kind": "hinge",
+      "pivot": [
+        -2.54,
+        0.43
+      ],
+      "occupiedWhenOpen": {
+        "minX": -2.57,
+        "maxX": -2.5,
+        "minZ": -0.56,
+        "maxZ": 0.46
+      }
+    }
+  ],
+  "rooms": [
+    {
+      "id": "deck",
+      "x": 3.05,
+      "z": 3.45,
+      "yaw": 3.141592653589793,
+      "label": "ウッドデッキ",
+      "space": "deck"
+    },
+    {
+      "id": "living",
+      "x": 2.68,
+      "z": 0.77,
+      "yaw": -1.4,
+      "label": "リビング"
+    },
+    {
+      "id": "kitchen",
+      "x": 0.84,
+      "z": -0.28,
+      "yaw": 2.72,
+      "label": "キッチン"
+    },
+    {
+      "id": "bedroom",
+      "x": -4.32,
+      "z": 1.02,
+      "yaw": -2.7,
+      "label": "寝室"
+    },
+    {
+      "id": "bath",
+      "x": -2.16,
+      "z": -0.21,
+      "yaw": 2.59,
+      "label": "浴室・洗面・トイレ"
+    },
+    {
+      "id": "entry",
+      "x": 5.41,
+      "z": 0.49,
+      "yaw": -1.65,
+      "label": "玄関・収納"
+    },
+    {
+      "id": "entrance-step",
+      "x": 6.55,
+      "z": 0.42,
+      "yaw": -1.5707963267948966,
+      "label": "玄関外",
+      "space": "landing"
+    }
+  ],
+  "route": [
+    "deck",
+    "living",
+    "kitchen",
+    "bath",
+    "bedroom",
+    "entry"
+  ],
+  "zones": [
+    {
+      "room": "entrance-step",
+      "bounds": {
+        "minX": 6.01,
+        "maxX": 6.81,
+        "minZ": -0.11,
+        "maxZ": 0.95
+      }
+    },
+    {
+      "room": "deck",
+      "bounds": {
+        "minX": -3.71,
+        "maxX": 5.31,
+        "minZ": 1.74,
+        "maxZ": 4.76
+      }
+    },
+    {
+      "room": "bedroom",
+      "bounds": {
+        "minX": -6,
+        "maxX": -2.92,
+        "minZ": -1.7,
+        "maxZ": 1.7
+      }
+    },
+    {
+      "room": "bath",
+      "bounds": {
+        "minX": -2.92,
+        "maxX": -0.55,
+        "minZ": -1.7,
+        "maxZ": 0.43
+      }
+    },
+    {
+      "room": "entry",
+      "bounds": {
+        "minX": 4.75,
+        "maxX": 6.01,
+        "minZ": -1.7,
+        "maxZ": 1.7
+      }
+    },
+    {
+      "room": "kitchen",
+      "bounds": {
+        "minX": -0.55,
+        "maxX": 3.66,
+        "minZ": -1.7,
+        "maxZ": -0.12
+      }
+    },
+    {
+      "room": "living",
+      "bounds": {
+        "minX": -6,
+        "maxX": 6,
+        "minZ": -1.7,
+        "maxZ": 1.7
+      }
+    }
+  ]
+}

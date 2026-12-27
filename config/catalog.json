@@ -1,0 +1,4 @@
+{
+  "manufacturer": "./config/manufacturer.json",
+  "prices": "./config/pricing.json"
+}

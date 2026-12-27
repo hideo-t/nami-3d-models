@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><title>NAMI 3Dモデル一覧</title>
+<meta name="claude:search" content="トレーラーハウスの3Dモデルを切り替えて見るページ。住宅、カフェ、自立型、未来モデル3種、DRIFTの外観と室内を見て回り、時刻や容量、家具を変えられる。上部にモデルの切り替えバーがあり、その下が海辺の3D画面。モデルハウスの内覧、3Dビューアー、展示場。">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light}*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{display:grid;grid-template-rows:auto minmax(0,1fr);background:#dfe9e4;color:#fff;font:15px/1.4 "Yu Gothic UI","Hiragino Sans",sans-serif;overflow:hidden}
+nav{display:flex;gap:4px;padding:4px 8px;background:#12302d;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;display:flex;align-items:center;min-height:40px;padding:0 14px;border-radius:8px;color:#dcebe5;text-decoration:none;font-weight:600;white-space:nowrap}
+nav a:hover{background:#ffffff1f}nav a[aria-current]{background:#f1e8d4;color:#12302d}nav a:focus-visible{outline:3px solid #f0a06b;outline-offset:-3px}
+iframe{display:block;width:100%;height:100%;border:0}
+#say{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);max-width:90vw;margin:0;padding:12px 18px;border-radius:10px;background:#12302d}
+@media(max-height:480px){nav a{min-height:32px}}
+</style></head><body>
+<nav aria-label="モデルを選ぶ"></nav><iframe id="frame" title="3Dモデル" allow="fullscreen" allowfullscreen></iframe><p id="say" role="status" hidden></p>
+<script>{
+const models=[['house','住宅',''],['cafe','カフェ','cafe'],['offgrid','自立型','offgrid'],['near','未来 ニア','future-near'],['full','未来 フル','future-full'],['wa','未来 静','future-wa'],['drift','DRIFT','drift']];
+const nav=document.querySelector('nav'),frame=document.getElementById('frame'),say=document.getElementById('say');let now='',timer;
+nav.innerHTML=models.map(([id,name])=>`<a href="#${id}">${name}</a>`).join('');
+const show=()=>{
+  const m=models.find(m=>'#'+m[0]===location.hash)??models[0];if(m[0]===now)return;now=m[0];
+  // Replace the frame so that Back moves between models, not inside the frame.
+  frame.contentWindow.location.replace(new URL('model-'+now+'.html',document.baseURI));frame.title=m[1]+'の3Dモデル';
+  for(const a of nav.children){if(a.hash==='#'+now){a.setAttribute('aria-current','page');a.scrollIntoView({block:'nearest',inline:'center'});}else a.removeAttribute('aria-current');}
+};
+addEventListener('hashchange',show);
+addEventListener('message',e=>{
+  if(e.source!==frame.contentWindow||!e.data)return;
+  if(typeof e.data.model==='string'){const m=models.find(m=>m[2]===e.data.model);if(m)location.hash=m[0];}
+  if(e.data.blocked){say.textContent='この閲覧用ページでは、画像やPDFを保存できません。';say.hidden=false;clearTimeout(timer);timer=setTimeout(()=>say.hidden=true,4500);}
+});
+show();
+}</script></body></html>

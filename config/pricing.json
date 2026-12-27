@@ -1,0 +1,214 @@
+{
+  "pricing": {
+    "currency": "JPY",
+    "basePrice": 8800000,
+    "taxRate": 0.1,
+    "taxBasis": "税込（デモ想定）",
+    "excluded": [
+      "輸送費",
+      "現地設置工事費"
+    ]
+  },
+  "groups": [
+    {
+      "id": "exterior",
+      "label": "外壁",
+      "defaultOptionId": "black",
+      "options": [
+        {
+          "id": "black",
+          "label": "ブラック",
+          "price": 0
+        },
+        {
+          "id": "white",
+          "label": "ホワイト",
+          "price": 0
+        },
+        {
+          "id": "navy",
+          "label": "ネイビー",
+          "price": 0
+        },
+        {
+          "id": "wood",
+          "label": "木目",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": "floor",
+      "label": "床材",
+      "defaultOptionId": "natural",
+      "options": [
+        {
+          "id": "natural",
+          "label": "ナチュラルオーク",
+          "price": 0
+        },
+        {
+          "id": "walnut",
+          "label": "ウォールナット",
+          "price": 0
+        },
+        {
+          "id": "whiteoak",
+          "label": "ホワイトオーク",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": "wall",
+      "label": "内壁",
+      "defaultOptionId": "white",
+      "options": [
+        {
+          "id": "white",
+          "label": "ホワイト",
+          "price": 0
+        },
+        {
+          "id": "gray",
+          "label": "グレー",
+          "price": 0
+        },
+        {
+          "id": "wood",
+          "label": "木目",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "label": "キッチン",
+      "defaultOptionId": "standard",
+      "options": [
+        {
+          "id": "standard",
+          "label": "スタンダード",
+          "price": 0
+        },
+        {
+          "id": "premium",
+          "label": "プレミアム",
+          "price": 400000
+        }
+      ]
+    },
+    {
+      "id": "furniture",
+      "label": "家具",
+      "defaultOptionId": "standard",
+      "options": [
+        {
+          "id": "none",
+          "label": "家具なし",
+          "price": 0
+        },
+        {
+          "id": "standard",
+          "label": "標準セット",
+          "price": 0
+        },
+        {
+          "id": "premium",
+          "label": "高級セット",
+          "price": 600000
+        }
+      ]
+    },
+    {
+      "id": "deck",
+      "label": "デッキ",
+      "defaultOptionId": "standard",
+      "options": [
+        {
+          "id": "none",
+          "label": "デッキなし",
+          "price": 0
+        },
+        {
+          "id": "standard",
+          "label": "標準デッキ",
+          "price": 0
+        },
+        {
+          "id": "large",
+          "label": "大型デッキ",
+          "price": 800000
+        }
+      ]
+    },
+    {
+      "id": "solar",
+      "label": "太陽光発電",
+      "defaultOptionId": "no",
+      "options": [
+        {
+          "id": "no",
+          "label": "なし",
+          "price": 0
+        },
+        {
+          "id": "yes",
+          "label": "追加する",
+          "price": 700000
+        }
+      ]
+    },
+    {
+      "id": "largeSash",
+      "label": "大型サッシ",
+      "defaultOptionId": "no",
+      "options": [
+        {
+          "id": "no",
+          "label": "なし",
+          "price": 0
+        },
+        {
+          "id": "yes",
+          "label": "追加する",
+          "price": 300000
+        }
+      ]
+    },
+    {
+      "id": "insulation",
+      "label": "高断熱仕様",
+      "defaultOptionId": "no",
+      "options": [
+        {
+          "id": "no",
+          "label": "なし",
+          "price": 0
+        },
+        {
+          "id": "yes",
+          "label": "追加する",
+          "price": 500000
+        }
+      ]
+    },
+    {
+      "id": "ac",
+      "label": "エアコン",
+      "defaultOptionId": "no",
+      "options": [
+        {
+          "id": "no",
+          "label": "なし",
+          "price": 0
+        },
+        {
+          "id": "yes",
+          "label": "追加する",
+          "price": 200000
+        }
+      ]
+    }
+  ]
+}
